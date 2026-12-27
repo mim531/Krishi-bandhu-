@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smart Agriculture - কৃষকের জন্য আধুনিক কৃষি তথ্য ও সহায়তা।">
+  <title>Smart Agriculture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="js/data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="website-layout">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Krishi Bondhu home">
+        <span class="brand-icon" aria-hidden="true">🌿</span>
+        <span class="brand-name">Smart <strong>Agriculture</strong><small>AGRICULTURE PLATFORM</small></span>
+      </a>
+      <p class="nav-caption">MAIN MENU</p>
+      <nav class="navigation" aria-label="Main navigation">
+        <a class="nav-link active" href="#home"><span class="nav-icon">⌂</span>Home</a>
+        <a class="nav-link" href="#crop-library"><span class="nav-icon crop-library-icon">▤</span>Crop Library</a>
+        <a class="nav-link" href="#disease-center"><span class="nav-icon">✚</span>Disease Center</a>
+        <a class="nav-link" href="#soil-guide"><span class="nav-icon">♧</span>Soil Guide</a>
+        <a class="nav-link" href="#natural-solutions"><span class="nav-icon">🍃</span>Natural Solutions</a>
+        <a class="nav-link" href="#smart-agriculture"><span class="nav-icon">⌘</span>Smart Agriculture</a>
+        <a class="nav-link" href="#ai-assistant"><span class="nav-icon">✧</span>AI Assistant</a>
+        <a class="nav-link" href="#weather"><span class="nav-icon">☀</span>Weather</a>
+        <a class="nav-link" href="#market-cost"><span class="nav-icon">৳</span>Market &amp; Cost</a>
+        <a class="nav-link" href="#calendar"><span class="nav-icon">▦</span>Calendar</a>
+        <a class="nav-link" href="#expert-advice"><span class="nav-icon">♙</span>Expert Advice</a>
+      </nav>
+      <div class="sidebar-note"><span class="note-icon">🌿</span><p><strong>Grow better,</strong><br>live better.</p></div>
+    </aside>
+
+    <div class="main-wrapper">
+      <header class="header">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">☰</button>
+        <div class="header-intro"><span class="eyebrow">WELCOME TO KRISHI BONDHU</span><h1>Smart Agriculture</h1></div>
+        <form class="search-box" id="searchForm" role="search">
+          <span aria-hidden="true">⌕</span>
+          <input id="siteSearch" type="search" placeholder="Search agriculture information..." aria-label="Search agriculture information">
+          <button type="submit">Search</button>
+        </form>
+      </header>
+
+      <main class="main-content">
+        <section id="home" class="page-section">
+          <section class="hero-section">
+            <div class="hero-copy">
+              <span class="hero-tag"><span class="pulse-dot"></span> SMART FARMING • BETTER FUTURE</span>
+              <h2>Grow smarter.<br><span>Harvest better.</span></h2>
+              <p>কৃষির সঠিক তথ্য, আধুনিক প্রযুক্তি ও প্রয়োজনীয় পরামর্শ—সবকিছু এক জায়গায়, আপনার পাশে কৃষি বন্ধু।</p>
+              <a class="primary-button" href="#crop-library">Explore Agriculture <span>↗</span></a>
+            </div>
+            <div class="hero-visual" role="img" aria-label="Green farm field and agricultural landscape">
+              <img src="https://media.istockphoto.com/id/1465642013/photo/a-vibrant-green-soybean-field-nestled-in-a-natural-setting.jpg?s=612x612&w=0&k=20&c=ukaUysAFOmCHYpOkVHZi-dYjKXNMh-QnIq40KEG3NuQ=" alt="Green farm field and agricultural landscape">
+              <div class="image-overlay"></div>
+              <div class="image-label"><span class="label-dot"></span> Smart farming starts here</div>
+              <div class="hero-stat"><span>🚜</span><div><strong>Better farming</strong><small>Knowledge for every farmer</small></div></div>
+            </div>
+            <div class="hero-glow"></div>
+          </section>
+
+          <section class="section-heading">
+            <div><span class="eyebrow">EXPLORE OUR SERVICES</span><h2>Everything for <span>your farm</span></h2><p>আপনার কৃষিকাজের প্রয়োজনীয় তথ্য ও সেবা খুঁজে নিন।</p></div>
+            <span class="section-mark">01 / SERVICES</span>
+          </section>
+          <section class="features" aria-label="Agriculture services">
+            <a class="feature-card card-green" href="#crop-library" data-search="crop health crop library ফসল ধান গম পাট">
+              <img class="card-image" src="https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+              <span class="card-icon">🌿</span><span class="card-number">01</span><h3>Crop Library</h3><p>ফসলের পরিচর্যা, বৃদ্ধি ও উৎপাদন সম্পর্কে জানুন।</p><span class="card-link">Explore guide <b>↗</b></span>
+            </a>
+            <a class="feature-card card-earth" href="#soil-guide" data-search="soil guide soil pH মাটি মাটির পরীক্ষা উর্বরতা">
+              <img class="card-image" src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+              <span class="card-icon">♧</span><span class="card-number">02</span><h3>Soil Guide</h3><p>মাটির ধরন, pH, উর্বরতা ও উপযোগী ফসল জানুন।</p><span class="card-link">Explore guide <b>↗</b></span>
+            </a>
+            <a class="feature-card card-weather" href="#weather" data-search="weather আবহাওয়া বৃষ্টি তাপমাত্রা">
+              <img class="card-image" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+              <span class="card-icon">☀</span><span class="card-number">03</span><h3>Weather</h3><p>আবহাওয়া ও কৃষিকাজের জন্য প্রয়োজনীয় সতর্কতা।</p><span class="card-link">View weather <b>↗</b></span>
+            </a>
+            <a class="feature-card card-ai" href="#ai-assistant" data-search="AI assistant কৃষি সহকারী প্রশ্ন উত্তর">
+              <img class="card-image" src="https://images.unsplash.com/photo-1516253593875-bd7ba052fbc5?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+              <span class="card-icon">✧</span><span class="card-number">04</span><h3>AI Assistant</h3><p>কৃষি বিষয়ে প্রশ্ন করুন, প্রয়োজনীয় তথ্য খুঁজুন।</p><span class="card-link">Ask assistant <b>↗</b></span>
+            </a>
+            <a class="feature-card card-earth" href="#disease-center" data-search="disease center রোগ পোকা লক্ষণ প্রতিকার">
+              <img class="card-image" src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+              <span class="card-icon">✚</span><span class="card-number">05</span><h3>Disease Center</h3><p>ফসলের রোগের লক্ষণ, কারণ ও প্রতিরোধ সম্পর্কে জানুন।</p><span class="card-link">Find solutions <b>↗</b></span>
+            </a>
+            <a class="feature-card card-green" href="#natural-solutions" data-search="natural solutions organic compost neem জৈব সার নিম">
+              <img class="card-image" src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+              <span class="card-icon">🍃</span><span class="card-number">06</span><h3>Natural Solutions</h3><p>জৈব সার ও প্রাকৃতিক উপায়ে ফসলের যত্ন নিন।</p><span class="card-link">Learn more <b>↗</b></span>
+            </a>
+            <a class="feature-card card-ai" href="#market-cost" data-search="market cost price বাজার দর খরচ লাভ">
+              <img class="card-image" src="https://images.unsplash.com/photo-1590682680695-43b964a3ae17?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+              <span class="card-icon">৳</span><span class="card-number">07</span><h3>Market &amp; Cost</h3><p>বাজারদর, উৎপাদন খরচ ও লাভ-ক্ষতির হিসাব।</p><span class="card-link">Explore market <b>↗</b></span>
+            </a>
+            <a class="feature-card card-weather" href="#calendar" data-search="calendar farming calendar কৃষি ক্যালেন্ডার মৌসুম">
+              <img class="card-image" src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+              <span class="card-icon">▦</span><span class="card-number">08</span><h3>Farming Calendar</h3><p>মৌসুম অনুযায়ী বপন, পরিচর্যা ও ফসল কাটার সময়।</p><span class="card-link">View calendar <b>↗</b></span>
+            </a>
+            <a class="feature-card card-earth" href="#expert-advice" data-search="expert advice কৃষি বিশেষজ্ঞ পরামর্শ">
+              <img class="card-image" src="https://images.unsplash.com/photo-1628352081506-83c43123ed6d?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+              <span class="card-icon">♙</span><span class="card-number">09</span><h3>Expert Advice</h3><p>কৃষি বিশেষজ্ঞের পরামর্শ ও নির্ভরযোগ্য নিবন্ধ।</p><span class="card-link">Get advice <b>↗</b></span>
+            </a>
+          </section>
+        </section>
+
+        <section id="search-results" class="page-section app-section" hidden><div id="globalResults"></div></section>
+        <section id="crop-library" class="page-section app-section" hidden><div id="cropGrid"></div></section>
+        <section id="disease-center" class="page-section app-section" hidden><div id="diseaseGrid"></div></section>
+        <section id="soil-guide" class="page-section app-section" hidden><div id="soilGrid"></div></section>
+        <section id="natural-solutions" class="page-section app-section" hidden><div id="naturalGrid"></div></section>
+        <section id="smart-agriculture" class="page-section app-section" hidden><div id="techGrid"></div></section>
+        <section id="ai-assistant" class="page-section app-section" hidden><div id="aiPanel"></div></section>
+        <section id="weather" class="page-section app-section" hidden><div id="weatherPanel"></div></section>
+        <section id="market-cost" class="page-section app-section" hidden><div id="marketPanel"></div></section>
+        <section id="calendar" class="page-section app-section" hidden><div id="calendarPanel"></div></section>
+        <section id="expert-advice" class="page-section app-section" hidden><div id="expertPanel"></div></section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-column footer-about"><a class="footer-brand" href="#home">🌿 Smart Agriculture</a><p>কৃষকের পাশে, আধুনিক কৃষির পথে। সহজ ও প্রয়োজনীয় কৃষি তথ্য পৌঁছে দেওয়াই আমাদের লক্ষ্য।</p></div>
+          <div class="footer-column"><h3>Quick Links</h3><a href="#home">Home</a><a href="#crop-library">Crop Library</a><a href="#disease-center">Disease Center</a><a href="#ai-assistant">AI Assistant</a></div>
+          <div class="footer-column"><h3>Contact Information</h3><p>কৃষি কল সেন্টার</p><a class="helpline" href="tel:16123">১৬১২৩</a><small>নম্বরটি প্রকাশের আগে সরকারি উৎস থেকে যাচাই করুন।</small></div>
+          <div class="footer-column"><h3>Follow Us</h3><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook ↗</a><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube ↗</a></div>
+        </div>
+        <div class="footer-bottom"><div class="legal-links"><span>Privacy Policy</span><span>Terms &amp; Conditions</span></div><p>© <span id="year">2026</span> Smart Agriculture. All Rights Reserved.</p></div>
+      </footer>
+    </div>
+  </div>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <noscript>এই ওয়েবসাইটের ইন্টারঅ্যাক্টিভ সুবিধা চালাতে JavaScript সক্রিয় করুন।</noscript>
+</body>
+</html>
